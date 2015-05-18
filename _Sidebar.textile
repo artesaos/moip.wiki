@@ -1,0 +1,36 @@
+"Home":https://github.com/SOSTheBlack/moip/wiki
+"Instalação":https://github.com/SOSTheBlack/moip/wiki/Instala%C3%A7%C3%A3o
+"Comandos e Configurações":https://github.com/SOSTheBlack/moip/wiki/Comandos-e-Configura%C3%A7%C3%B5es
+* "moip:auth":https://github.com/SOSTheBlack/moip/wiki/moip:assets
+* "moip:auth":https://github.com/SOSTheBlack/moip/wiki/moip:auth
+* "moip:billet":https://github.com/SOSTheBlack/moip/wiki/moip:billet
+* "moip:config":https://github.com/SOSTheBlack/moip/wiki/moip:config
+* "moip:creditcard":https://github.com/SOSTheBlack/moip/wiki/moip:creditcard
+* "moip:debit":https://github.com/SOSTheBlack/moip/wiki/moip:debit
+* "moip:debitcard":https://github.com/SOSTheBlack/moip/wiki/moip:debitcard
+* "moip:financing":https://github.com/SOSTheBlack/moip/wiki/moip:financing
+* "moip:install":https://github.com/SOSTheBlack/moip/wiki/moip:install
+* "moip:migrate":https://github.com/SOSTheBlack/moip/wiki/moip:migrate
+* "moip:payment":https://github.com/SOSTheBlack/moip/wiki/moip:payment
+* "moip:reason":https://github.com/SOSTheBlack/moip/wiki/moip:reason
+* "moip:receiver":https://github.com/SOSTheBlack/moip/wiki/moip:receiver
+* "moip:seeds":https://github.com/SOSTheBlack/moip/wiki/moip:seeds
+* "moip:urlnotification":https://github.com/SOSTheBlack/moip/wiki/moip:urlnotification
+
+"MoipApi::parcel()":https://github.com/SOSTheBlack/moip/wiki/MoipApi::parcel%28%29
+"MoipApi::response()":https://github.com/SOSTheBlack/moip/wiki/MoipApi::response%28%29
+"MoipApi:postOrder()":https://github.com/SOSTheBlack/moip/wiki/MoipApi::postOrder%28%29
+* "unique":https://github.com/SOSTheBlack/moip/wiki/unique_id
+* "payer":https://github.com/SOSTheBlack/moip/wiki/payer
+* "prices":https://github.com/SOSTheBlack/moip/wiki/prices
+* "reason":https://github.com/SOSTheBlack/moip/wiki/reason
+* "receiver":https://github.com/SOSTheBlack/moip/wiki/receiver
+* "parcel":https://github.com/SOSTheBlack/moip/wiki/parcel
+* "comission":https://github.com/SOSTheBlack/moip/wiki/comission
+* "billet":https://github.com/SOSTheBlack/moip/wiki/billet
+* "message":https://github.com/SOSTheBlack/moip/wiki/message
+* "returnURL":https://github.com/SOSTheBlack/moip/wiki/returnURL
+* "notificationURL":https://github.com/SOSTheBlack/moip/wiki/notificationURL
+* "paymentWay":https://github.com/SOSTheBlack/moip/wiki/paymentWay
+
+"Checkout transparente (Teste)":https://github.com/SOSTheBlack/moip/wiki/Checkout-transparente
