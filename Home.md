@@ -1,10 +1,10 @@
 # Visão Geral
 
-O SOSTheBlack/moip é o melhor package para encontrar tudo que você precisa saber para usar o Moip. Aqui você encontra a documentação completa de nosso package.
+O artesaos/moip é o melhor package para encontrar tudo que você precisa saber para usar o Moip. Aqui você encontra a documentação completa de nosso package.
 
-## O SOSTheBlack/moip
+## O artesaos/moip
 
-O SOSTheBlack/moip oferece todas as ferramentas necessárias para você receber pagamentos online usando a API v1 do Moip. Você terá segurança, disponibilidade, simplicidade e conversão, e o que os clientes mais querem, o **checkout transparente**.
+O artesaos/moip oferece todas as ferramentas necessárias para você receber pagamentos online usando a API v1 do Moip. Você terá segurança, disponibilidade, simplicidade e conversão, e o que os clientes mais querem, o **checkout transparente**.
 
 ## Como funciona
 ![Como funciona](https://labs.moip.com.br/wp-content/uploads/2012/06/regua.jpg)

@@ -14,7 +14,7 @@ Adicionando um novo item no seu provider
     'Illuminate\Foundation\Providers\ArtisanServiceProvider',
     'Illuminate\Auth\AuthServiceProvider',
     ...
-    'SOSTheBlack\Moip\MoipServiceProvider',
+    'artesaos\Moip\MoipServiceProvider',
 ),
 ```
 #### Facade
@@ -24,8 +24,8 @@ Adicionando um novo item no seu facade
     'App'        => 'Illuminate\Support\Facades\App',
     'Artisan'    => 'Illuminate\Support\Facades\Artisan',
     ...
-    'MoipApi'           => 'SOSTheBlack\Moip\Facades\Moip',
-    'MoipController'    => 'SOSTheBlack\Moip\Facades\Controller',
+    'MoipApi'           => 'artesaos\Moip\Facades\Moip',
+    'MoipController'    => 'artesaos\Moip\Facades\Controller',
 ),
 ```
 
@@ -37,7 +37,7 @@ php artisan moip:install
 Com isso será feita a instalação e configuração completa em seu sistema.
 
 Para conferir todos os comandos basta executar `php artisan moip`.
-Para saber detalhes de cada um veja esse página de [Comandos](https://github.com/SOSTheBlack/moip/wiki/Comandos-e-Configura%C3%A7%C3%B5es)
+Para saber detalhes de cada um veja esse página de [Comandos](https://github.com/artesaos/moip/wiki/Comandos-e-Configura%C3%A7%C3%B5es)
 
 
 
