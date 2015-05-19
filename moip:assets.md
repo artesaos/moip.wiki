@@ -8,4 +8,4 @@ Pelo terminal no repositório do seu projeto execute o seguinte comando.
 php artisan moip:assets
 ```
 
-Feiro isso será criado nas sua pasta public uma pasta packages/sostheblack/moip
+Feiro isso será criado nas sua pasta public uma pasta packages/artesaos/moip
